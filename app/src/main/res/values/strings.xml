@@ -1,0 +1,134 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">عين الصقر ٣٫٠</string>
+    <string name="app_subtitle">قناص النخبة — محاكاة تدريبية</string>
+
+    <!-- Main menu -->
+    <string name="menu_start">بدء التدريب</string>
+    <string name="menu_campaign">الحملة التدريبية</string>
+    <string name="menu_settings">الإعدادات</string>
+    <string name="menu_calibration">المعايرة والتحكم</string>
+    <string name="menu_stats">الإحصائيات</string>
+    <string name="menu_quit">خروج</string>
+    <string name="menu_stages_done">المراحل المكتملة: %1$d / %2$d</string>
+
+    <!-- Campaign -->
+    <string name="campaign_title">الحملة التدريبية</string>
+    <string name="stage_number">المرحلة %1$d</string>
+    <string name="stage_locked">مقفلة</string>
+    <string name="stage_completed">مكتملة</string>
+    <string name="difficulty_easy">سهلة</string>
+    <string name="difficulty_medium">متوسطة</string>
+    <string name="difficulty_hard">صعبة</string>
+    <string name="difficulty_expert">خبير</string>
+
+    <!-- Briefing -->
+    <string name="briefing_objective">الهدف</string>
+    <string name="briefing_waves">عدد الموجات</string>
+    <string name="briefing_targets">أهداف التدريب</string>
+    <string name="briefing_civilians">مدنيون في المشهد</string>
+    <string name="briefing_time">الوقت</string>
+    <string name="briefing_light">الإضاءة</string>
+    <string name="briefing_start">ابدأ المهمة</string>
+    <string name="briefing_note">محاكاة تدريبية خيالية. الأهداف التدريبية مميزة بعلامة برتقالية، والمدنيون بألوان زاهية. إصابة أي مدني تُفشل المهمة.</string>
+
+    <!-- HUD -->
+    <string name="hud_wave">الموجة %1$d / %2$d</string>
+    <string name="hud_targets_left">الأهداف المتبقية: %1$d</string>
+    <string name="hud_score">النقاط %1$d</string>
+    <string name="hud_time">%1$s</string>
+    <string name="hud_fire">إطلاق</string>
+    <string name="hud_focus">تركيز</string>
+    <string name="hud_scope">منظار</string>
+    <string name="hud_breath">النَفَس</string>
+    <string name="hud_accuracy">الدقة %1$d%%</string>
+    <string name="hud_health">الجاهزية</string>
+    <string name="hud_civilian_hit">إصابة مدني!</string>
+    <string name="hud_target_hit">إصابة</string>
+    <string name="hud_headshot">إصابة رأس</string>
+    <string name="hud_miss">خطأ</string>
+
+    <!-- Pause -->
+    <string name="pause_title">إيقاف مؤقت</string>
+    <string name="pause_resume">متابعة</string>
+    <string name="pause_restart">إعادة المهمة</string>
+    <string name="pause_settings">الإعدادات</string>
+    <string name="pause_quit">الخروج للمهمة</string>
+
+    <!-- Results -->
+    <string name="results_success">أُنجزت المهمة</string>
+    <string name="results_failed">فشلت المهمة</string>
+    <string name="results_failed_civilian">السبب: إصابة مدني</string>
+    <string name="results_failed_time">السبب: انتهى الوقت</string>
+    <string name="results_score">النقاط النهائية</string>
+    <string name="results_accuracy">الدقة</string>
+    <string name="results_hits">الإصابات</string>
+    <string name="results_targets">أهداف مُصابة</string>
+    <string name="results_civilians">مدنيون مُصابون</string>
+    <string name="results_next">المرحلة التالية</string>
+    <string name="results_retry">إعادة</string>
+    <string name="results_menu">القائمة</string>
+
+    <!-- Settings -->
+    <string name="settings_title">الإعدادات</string>
+    <string name="settings_tab_graphics">الرسوميات</string>
+    <string name="settings_tab_controls">التحكم</string>
+    <string name="settings_tab_audio">الصوت</string>
+    <string name="settings_tab_camera">الكاميرا</string>
+    <string name="settings_quality">جودة العرض</string>
+    <string name="graphics_ultra">فائقة</string>
+    <string name="graphics_high">عالية</string>
+    <string name="graphics_balanced">متوازنة</string>
+    <string name="graphics_low">منخفضة</string>
+    <string name="settings_shadows">الظلال</string>
+    <string name="settings_bloom">الإشراق السينمائي</string>
+    <string name="settings_ao">الانسداد المحيطي</string>
+    <string name="settings_dynamic_res">الدقة التكيفية</string>
+    <string name="settings_fog">الضباب والغبار</string>
+    <string name="settings_sensitivity">حساسية اللمس</string>
+    <string name="settings_gyro">توجيه بالجيروسكوب</string>
+    <string name="settings_gyro_sensitivity">حساسية الجيروسكوب</string>
+    <string name="settings_assist">مساعد التثبيت</string>
+    <string name="settings_master_volume">مستوى الصوت</string>
+    <string name="settings_sfx_volume">المؤثرات</string>
+    <string name="settings_ambient_volume">المحيط</string>
+    <string name="settings_mute">كتم الصوت</string>
+    <string name="settings_camera_tracking">تتبع الوجه واليدين</string>
+    <string name="settings_camera_note">تعمل المعالجة على الجهاز فقط. لا تُرسل صور الكاميرا إلى أي خادم. عند إيقاف التتبع يعود التحكم باللمس تلقائياً.</string>
+    <string name="settings_performance_note">الجودة الفائقة متاحة على الأجهزة القادرة فقط. تُخفض الإعدادات تلقائياً عند ارتفاع حرارة الجهاز.</string>
+    <string name="settings_thermal_state">الحالة الحرارية: %1$s</string>
+
+    <!-- Calibration -->
+    <string name="calibration_title">معايرة التحكم</string>
+    <string name="calibration_hint">حرّك جهازك لتوجيه الكاميرا، ثم اضغط «تصفير» لتثبيت الاتجاه الحالي كمركز.</string>
+    <string name="calibration_center">تصفير</string>
+    <string name="calibration_gyro">الجيروسكوب</string>
+    <string name="calibration_touch">اللمس</string>
+    <string name="calibration_camera">كاميرا التتبع</string>
+    <string name="calibration_camera_start">تشغيل الكاميرا</string>
+    <string name="calibration_camera_stop">إيقاف الكاميرا</string>
+    <string name="calibration_camera_active">الكاميرا تعمل الآن — المؤشر مرئي</string>
+    <string name="calibration_camera_off">الكاميرا متوقفة</string>
+    <string name="calibration_permission_needed">تحتاج الكاميرا إلى إذن التشغيل.</string>
+    <string name="calibration_camera_unavailable">تتبع الوجه واليدين غير متاح على هذا الجهاز. سيبقى التحكم باللمس متاحاً.</string>
+    <string name="calibration_face_detected">تم كشف الوجه — الاستدارة %1$d°</string>
+    <string name="calibration_no_face">لم يُكشف وجه بعد</string>
+
+    <!-- Performance -->
+    <string name="stats_title">الإحصائيات</string>
+    <string name="stats_fps">معدل الإطارات: %1$d</string>
+    <string name="stats_resolution">الدقة الفعلية: %1$d×%2$d</string>
+    <string name="stats_quality">الجودة: %1$s</string>
+    <string name="stats_thermal">الحالة الحرارية: %1$s</string>
+    <string name="stats_camera">تتبع الكاميرا: %1$s</string>
+    <string name="stats_on">مفعّل</string>
+    <string name="stats_off">متوقف</string>
+
+    <string name="common_back">رجوع</string>
+    <string name="common_close">إغلاق</string>
+    <string name="common_on">مفعّل</string>
+    <string name="common_off">متوقف</string>
+    <string name="common_yes">نعم</string>
+    <string name="common_no">لا</string>
+    <string name="camera_indicator">الكاميرا قيد الاستخدام</string>
+</resources>

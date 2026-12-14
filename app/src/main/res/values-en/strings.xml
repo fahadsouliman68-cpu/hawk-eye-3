@@ -1,0 +1,125 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Hawk Eye 3.0</string>
+    <string name="app_subtitle">Sharpshooter — training simulation</string>
+
+    <string name="menu_start">Start training</string>
+    <string name="menu_campaign">Training campaign</string>
+    <string name="menu_settings">Settings</string>
+    <string name="menu_calibration">Calibration &amp; controls</string>
+    <string name="menu_stats">Statistics</string>
+    <string name="menu_quit">Exit</string>
+    <string name="menu_stages_done">Stages cleared: %1$d / %2$d</string>
+
+    <string name="campaign_title">Training campaign</string>
+    <string name="stage_number">Stage %1$d</string>
+    <string name="stage_locked">Locked</string>
+    <string name="stage_completed">Cleared</string>
+    <string name="difficulty_easy">Easy</string>
+    <string name="difficulty_medium">Medium</string>
+    <string name="difficulty_hard">Hard</string>
+    <string name="difficulty_expert">Expert</string>
+
+    <string name="briefing_objective">Objective</string>
+    <string name="briefing_waves">Waves</string>
+    <string name="briefing_targets">Training targets</string>
+    <string name="briefing_civilians">Civilians present</string>
+    <string name="briefing_time">Time</string>
+    <string name="briefing_light">Lighting</string>
+    <string name="briefing_start">Start mission</string>
+    <string name="briefing_note">Fictional training scenario. Training targets wear an orange marker. Civilians wear bright clothes. Hitting a civilian fails the mission.</string>
+
+    <string name="hud_wave">Wave %1$d / %2$d</string>
+    <string name="hud_targets_left">Targets left: %1$d</string>
+    <string name="hud_score">Score %1$d</string>
+    <string name="hud_time">%1$s</string>
+    <string name="hud_fire">Fire</string>
+    <string name="hud_focus">Focus</string>
+    <string name="hud_scope">Scope</string>
+    <string name="hud_breath">Breath</string>
+    <string name="hud_accuracy">Accuracy %1$d%%</string>
+    <string name="hud_health">Readiness</string>
+    <string name="hud_civilian_hit">Civilian hit!</string>
+    <string name="hud_target_hit">Hit</string>
+    <string name="hud_headshot">Headshot</string>
+    <string name="hud_miss">Miss</string>
+
+    <string name="pause_title">Paused</string>
+    <string name="pause_resume">Resume</string>
+    <string name="pause_restart">Restart mission</string>
+    <string name="pause_settings">Settings</string>
+    <string name="pause_quit">Back to mission list</string>
+
+    <string name="results_success">Mission complete</string>
+    <string name="results_failed">Mission failed</string>
+    <string name="results_failed_civilian">Reason: civilian hit</string>
+    <string name="results_failed_time">Reason: out of time</string>
+    <string name="results_score">Final score</string>
+    <string name="results_accuracy">Accuracy</string>
+    <string name="results_hits">Hits</string>
+    <string name="results_targets">Targets hit</string>
+    <string name="results_civilians">Civilians hit</string>
+    <string name="results_next">Next stage</string>
+    <string name="results_retry">Retry</string>
+    <string name="results_menu">Menu</string>
+
+    <string name="settings_title">Settings</string>
+    <string name="settings_tab_graphics">Graphics</string>
+    <string name="settings_tab_controls">Controls</string>
+    <string name="settings_tab_audio">Audio</string>
+    <string name="settings_tab_camera">Camera</string>
+    <string name="settings_quality">Quality preset</string>
+    <string name="graphics_ultra">Ultra</string>
+    <string name="graphics_high">High</string>
+    <string name="graphics_balanced">Balanced</string>
+    <string name="graphics_low">Low</string>
+    <string name="settings_shadows">Shadows</string>
+    <string name="settings_bloom">Cinematic bloom</string>
+    <string name="settings_ao">Ambient occlusion</string>
+    <string name="settings_dynamic_res">Adaptive resolution</string>
+    <string name="settings_fog">Fog and dust</string>
+    <string name="settings_sensitivity">Touch sensitivity</string>
+    <string name="settings_gyro">Gyroscope aiming</string>
+    <string name="settings_gyro_sensitivity">Gyroscope sensitivity</string>
+    <string name="settings_assist">Stabilisation assist</string>
+    <string name="settings_master_volume">Master volume</string>
+    <string name="settings_sfx_volume">Effects</string>
+    <string name="settings_ambient_volume">Ambience</string>
+    <string name="settings_mute">Mute</string>
+    <string name="settings_camera_tracking">Face and hand tracking</string>
+    <string name="settings_camera_note">All processing stays on the device. Camera frames are never uploaded. Touch controls return automatically when tracking is off.</string>
+    <string name="settings_performance_note">Ultra is available on capable devices only. Settings drop automatically when the device gets hot.</string>
+    <string name="settings_thermal_state">Thermal state: %1$s</string>
+
+    <string name="calibration_title">Control calibration</string>
+    <string name="calibration_hint">Move the device to aim, then press “Centre” to make the current direction the neutral point.</string>
+    <string name="calibration_center">Centre</string>
+    <string name="calibration_gyro">Gyroscope</string>
+    <string name="calibration_touch">Touch</string>
+    <string name="calibration_camera">Tracking camera</string>
+    <string name="calibration_camera_start">Start camera</string>
+    <string name="calibration_camera_stop">Stop camera</string>
+    <string name="calibration_camera_active">Camera is running — indicator visible</string>
+    <string name="calibration_camera_off">Camera is off</string>
+    <string name="calibration_permission_needed">Camera permission is required.</string>
+    <string name="calibration_camera_unavailable">Face and hand tracking is unavailable on this device. Touch controls stay available.</string>
+    <string name="calibration_face_detected">Face detected — yaw %1$d°</string>
+    <string name="calibration_no_face">No face detected yet</string>
+
+    <string name="stats_title">Statistics</string>
+    <string name="stats_fps">Frame rate: %1$d fps</string>
+    <string name="stats_resolution">Render size: %1$d×%2$d</string>
+    <string name="stats_quality">Quality: %1$s</string>
+    <string name="stats_thermal">Thermal state: %1$s</string>
+    <string name="stats_camera">Camera tracking: %1$s</string>
+    <string name="stats_on">On</string>
+    <string name="stats_off">Off</string>
+
+    <string name="common_back">Back</string>
+    <string name="common_close">Close</string>
+    <string name="common_on">On</string>
+    <string name="common_off">Off</string>
+    <string name="common_yes">Yes</string>
+    <string name="common_no">No</string>
+    <string name="camera_indicator">Camera in use</string>
+</resources>
