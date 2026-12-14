@@ -1,5 +1,7 @@
 # HAWK EYE 3.0 — عين الصقر: قناص النخبة
 
+[![Android CI](https://github.com/fahadsouliman68-cpu/hawk-eye-3/actions/workflows/android.yml/badge.svg)](https://github.com/fahadsouliman68-cpu/hawk-eye-3/actions/workflows/android.yml)
+
 A native Android 3D training-shooter prototype. Kotlin, Jetpack Compose UI, and a
 real-time PBR renderer built on Google Filament. Every scenario is fictional
 training content; civilians are always non-combatants and hitting one fails the
