@@ -65,6 +65,10 @@ class GameRenderer(
     private val targetAssets = mutableListOf<FilamentAsset>()
     private val civilianAssets = mutableListOf<FilamentAsset>()
 
+    // gltfio keeps the compressed source bytes for the lifetime of an asset,
+    // so the direct buffers must stay reachable.
+    private val assetBuffers = mutableListOf<ByteBuffer>()
+
     private var surfaceWidth = 1
     private var surfaceHeight = 1
     private var thermalLevel = 0
@@ -296,6 +300,7 @@ class GameRenderer(
             val buffer = ByteBuffer.allocateDirect(bytes.size)
             buffer.put(bytes)
             buffer.flip()
+            assetBuffers += buffer
             buffer
         }
     } catch (t: Throwable) {
@@ -410,6 +415,7 @@ class GameRenderer(
         }
         targetAssets.clear()
         civilianAssets.clear()
+        assetBuffers.clear()
 
         runCatching { loader?.destroy() }
         assetLoader = null

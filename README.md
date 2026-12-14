@@ -96,7 +96,10 @@ workflow does this automatically on every push.
 - `./gradlew :app:assembleDebug` → **BUILD SUCCESSFUL**, APK produced (84 MB, all
   ABIs), containing `assets/models/*.glb`, uncompressed `.task` models and all
   five `res/raw` cues.
-- `./gradlew :app:bundleRelease` → see build note below.
+- `./gradlew :app:bundleRelease` → **BUILD SUCCESSFUL**, `app-release.aab` (51 MB).
+  On a low-memory machine use `--no-daemon --max-workers=1
+  -Dorg.gradle.jvmargs="-Xmx1792m"`; the default heap can be killed by the
+  Android dex merge step on a 4 GB host.
 - Manifest checked: CAMERA + VIBRATE permissions, camera and gyroscope marked
   optional, OpenGL ES 3.0 required, RTL support enabled, no INTERNET permission.
 - Filament Java API signatures verified against the AAR before coding.
