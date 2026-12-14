@@ -14,3 +14,7 @@ ig.json
 cdx.txt
 codes.txt
 .kotlin/
+
+# Local build outputs / loose APKs
+*.apk
+*.aab

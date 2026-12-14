@@ -16,6 +16,14 @@ android {
         versionName = "3.0.0"
 
         testInstrumentationRunner = "androidx.test.runner.AndroidJUnitRunner"
+
+        // Optional single-ABI build for a smaller APK: -PabiFilter=arm64-v8a
+        val abiFilter = providers.gradleProperty("abiFilter").orNull
+        if (abiFilter != null) {
+            ndk {
+                abiFilters += abiFilter.split(",")
+            }
+        }
     }
 
     buildTypes {

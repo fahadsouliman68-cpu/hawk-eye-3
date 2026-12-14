@@ -3,6 +3,7 @@ name: Android CI
 on:
   push:
     branches: [ "main", "master" ]
+    tags: [ "v*" ]
   pull_request:
   workflow_dispatch:
 
@@ -37,14 +38,26 @@ jobs:
       - name: Bundle release AAB
         run: ./gradlew :app:bundleRelease --stacktrace
 
-      - name: Upload APK
+      - name: Upload APK as workflow artifact
         uses: actions/upload-artifact@v7
         with:
           name: hawk-eye-3-debug-apk
           path: app/build/outputs/apk/debug/*.apk
 
-      - name: Upload AAB
+      - name: Upload AAB as workflow artifact
         uses: actions/upload-artifact@v7
         with:
           name: hawk-eye-3-release-aab
           path: app/build/outputs/bundle/release/*.aab
+
+      - name: Attach builds to GitHub release
+        if: startsWith(github.ref, 'refs/tags/v')
+        uses: softprops/action-gh-release@v3
+        with:
+          body_path: .github/release-notes.md
+          prerelease: true
+          files: |
+            app/build/outputs/apk/debug/app-debug.apk
+            app/build/outputs/bundle/release/app-release.aab
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
